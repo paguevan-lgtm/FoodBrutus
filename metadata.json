@@ -1,0 +1,8 @@
+
+{
+  "name": "FoodBrutus - Gestão de Fome Bruta",
+  "description": "Cardápio insano com IA para lanchonetes de alto nível, Dashboard de performance bruta e pedidos via WhatsApp.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
